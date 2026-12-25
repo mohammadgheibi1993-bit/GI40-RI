@@ -23,7 +23,7 @@ Usage
 
 Inputs are the processed files of the Zenodo record (see README). The main
 index, Figs. 2-9 and all other results of the paper are produced by the
-authors' MATLAB code, archived on Zenodo (doi:10.5281/zenodo.23369742).
+authors' MATLAB code, archived on Zenodo (doi:10.5281/zenodo.25633108).
 """
 import argparse
 import os
