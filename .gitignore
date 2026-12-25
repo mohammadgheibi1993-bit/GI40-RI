@@ -1,0 +1,7 @@
+# survey data and generated output
+*.csv
+*.dta
+results/
+__pycache__/
+*.pyc
+.DS_Store
