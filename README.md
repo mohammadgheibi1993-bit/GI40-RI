@@ -11,7 +11,7 @@ The Green Industry 4.0 Readiness Index (GI40-RI) is a firm-level composite of si
 - D5 Circular economy and resource efficiency
 - D6 Supply chain and market integration
 
-The reference index is their equally weighted mean. It is computed from real survey responses of 426 Polish enterprises, 92 of them in manufacturing. The main index and Figs. 2–9 of the paper come from the authors' MATLAB code, which is archived on Zenodo: https://doi.org/10.5281/zenodo.21703436
+The reference index is their equally weighted mean. It is computed from real survey responses of 426 Polish enterprises, 92 of them in manufacturing. The main index and Figs. 2–9 of the paper come from the authors' MATLAB code, which is archived on Zenodo: https://doi.org/10.5281/zenodo.23369742
 
 ## What the script does
 
